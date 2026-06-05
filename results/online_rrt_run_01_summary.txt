@@ -1,0 +1,11 @@
+Online RRT Replanning Summary
+=============================
+success: True
+replan_count: 3
+executed_path_length_m: 8.185
+minimum_lidar_range_m: 0.120
+final_goal_error_m: 0.119
+cmd_smoothness: 3.756821
+avg_replan_time_ms: 41.341
+dynamic_obstacles: 2
+samples: 2664
