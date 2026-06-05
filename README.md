@@ -1,7 +1,7 @@
 # ROS2 Gazebo Online RRT Replanning
 
 <p align="center">
-  <img src="results/online_rrt_obstacle_test_02_animation.gif" width="700">
+  <img src="results/online_rrt_run_01_animation.gif" width="700">
 </p>
 
 This project implements **online RRT replanning** for a TurtleBot3 mobile robot in Gazebo using ROS2 Humble.
@@ -595,7 +595,7 @@ These settings give RRT more chances to find a path in constrained regions.
 ### Online RRT Replanning Animation
 
 <p align="center">
-  <img src="results/online_rrt_obstacle_test_02_animation.gif" width="700">
+  <img src="results/online_rrt_run_01_animation.gif" width="700">
 </p>
 
 The animation shows the executed robot trajectory as the robot moves toward the goal while obstacles are added and replanning events occur.
@@ -605,7 +605,7 @@ The animation shows the executed robot trajectory as the robot moves toward the 
 ### Executed Trajectory
 
 <p align="center">
-  <img src="results/online_rrt_obstacle_test_02_trajectory.png" width="700">
+  <img src="results/online_rrt_run_01_trajectory.png" width="700">
 </p>
 
 The trajectory plot shows:
@@ -626,7 +626,7 @@ Replanning points are marked on the trajectory.
 ### Command Velocity
 
 <p align="center">
-  <img src="results/online_rrt_obstacle_test_02_cmd_vel.png" width="700">
+  <img src="results/online_rrt_run_01_cmd_vel.png" width="700">
 </p>
 
 The command velocity plot shows the Pure Pursuit output:
@@ -643,7 +643,7 @@ Abrupt changes may happen when replanning changes the path.
 ### Minimum LiDAR Range
 
 <p align="center">
-  <img src="results/online_rrt_obstacle_test_02_min_scan.png" width="700">
+  <img src="results/online_rrt_run_01_min_scan.png" width="700">
 </p>
 
 The minimum LiDAR range is recorded from `/scan`.
@@ -691,13 +691,13 @@ Metric meaning:
 The project generates:
 
 ```text
-results/online_rrt_obstacle_test_02_summary.txt
-results/online_rrt_obstacle_test_02_trajectory.csv
-results/online_rrt_obstacle_test_02_replans.csv
-results/online_rrt_obstacle_test_02_trajectory.png
-results/online_rrt_obstacle_test_02_cmd_vel.png
-results/online_rrt_obstacle_test_02_min_scan.png
-results/online_rrt_obstacle_test_02_animation.gif
+results/online_rrt_run_01_summary.txt
+results/online_rrt_run_01_trajectory.csv
+results/online_rrt_run_01_replans.csv
+results/online_rrt_run_01_trajectory.png
+results/online_rrt_run_01_cmd_vel.png
+results/online_rrt_run_01_min_scan.png
+results/online_rrt_run_01_animation.gif
 ```
 
 ---
@@ -725,13 +725,13 @@ ros2-gazebo-online-rrt-replanning/
 │           └── online_rrt_replanner.py
 │
 └── results/
-    ├── online_rrt_obstacle_test_02_animation.gif
-    ├── online_rrt_obstacle_test_02_trajectory.png
-    ├── online_rrt_obstacle_test_02_cmd_vel.png
-    ├── online_rrt_obstacle_test_02_min_scan.png
-    ├── online_rrt_obstacle_test_02_summary.txt
-    ├── online_rrt_obstacle_test_02_trajectory.csv
-    └── online_rrt_obstacle_test_02_replans.csv
+    ├── online_rrt_run_01_animation.gif
+    ├── online_rrt_run_01_trajectory.png
+    ├── online_rrt_run_01_cmd_vel.png
+    ├── online_rrt_run_01_min_scan.png
+    ├── online_rrt_run_01_summary.txt
+    ├── online_rrt_run_01_trajectory.csv
+    └── online_rrt_run_01_replans.csv
 ```
 
 ---
@@ -835,7 +835,7 @@ source install/setup.bash
 ros2 run online_rrt_replanning online_rrt_replanner \
   --ros-args \
   -p output_dir:=results \
-  -p run_name:=online_rrt_obstacle_test_02 \
+  -p run_name:=online_rrt_run_01 \
   -p dynamic_obstacle_radius:=0.20 \
   -p replan_period_s:=999.0 \
   -p goal_sample_rate:=0.25 \
